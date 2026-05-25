@@ -1,5 +1,10 @@
 # AOSC — Alpha–Omega Singularity Coincidence
 
+
+This project is officially archived and versioned on the Open Science Framework (OSF):
+
+🔗 [OSF](https://osf.io/6sp9w/overview)
+
 **AOSC (Alpha–Omega Singularity Coincidence)** is a conceptual research project that investigates whether the initial and final boundary conditions of the universe are not merely related, but fundamentally identical under a deeper structural description.
 
 The framework explores the possibility that cosmic structure, temporal directionality, and low-entropy initial conditions emerge from a globally closed boundary configuration rather than from arbitrary or unexplained initial states.
