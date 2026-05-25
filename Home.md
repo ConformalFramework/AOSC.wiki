@@ -9,6 +9,7 @@ The framework explores the possibility that cosmic structure, temporal direction
 This project is officially archived and versioned on the Open Science Framework (OSF):
 
 🔗 [OSF](https://osf.io/6sp9w/overview)
+
 ---
 
 ## Motivation
